@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart | KDB Accessories</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- =========================
+       HEADER / NAVBAR
+  ========================== -->
+  <header class="site-header">
+    <nav class="main-nav">
+
+      <!-- Brand Logo -->
+      <div class="logo">KDB</div>
+
+      <!-- Back Button -->
+      <a href="index.html" class="btn btn-secondary">⬅ Continue Shopping</a>
+
+    </nav>
+  </header>
+
+
+  <!-- =========================
+       CART SECTION
+  ========================== -->
+  <section class="products-section">
+    <div class="container">
+
+      <h2>Your Shopping Cart</h2>
+
+      <!-- Cart Items Will Appear Here -->
+      <div id="cart-container"></div>
+
+      <!-- Cart Total -->
+      <h3 id="cart-total"></h3>
+
+      <!-- Empty Cart Message -->
+      <p id="empty-message" style="display:none;">
+        Your cart is currently empty 🛒
+      </p>
+
+    </div>
+  </section>
+<!--ORDER BUTTON-->
+   <div class="cart-summary">
+    <h2 id="cart-total"></h2>
+    <button id="order-btn" class="order-btn">Place Order</button>
+</div>
+
+<div id="toast" class="toast"></div>
+
+  <!-- Cart JavaScript -->
+  <script src="script.js"></script>
+<script src="cart.js"></script>
+
+</body>
+</html>
